@@ -1,0 +1,62 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "A student is solving 248 × 5.<br> He writes: 248 ÷ 2 = 124.<br> What should be the next step?",
+    "options": ["Multiply 124 by 5", "Add 248 and 124", "Multiply 124 by 10", "Multiply 248 by 2"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q2",
+    "question": "You are solving 126 × 4 by splitting 126 into parts. Which is the correct way?",
+    "options": ["(120×4)+(6×4)", "(100×4)+(20×2)+(6×6)", "(60×4)+(60×4)", "(126×2)+(4×2)"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q3",
+    "question": "In the multiplication 6×5×2×10, what should be the first step?",
+    "options": ["Multiply 10 and 6", "Multiply 10 and 5", "Multiply 6 and 5", "Multiple 5 and 2"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q4",
+    "question": "You are solving 297×6 by rounding 297 up to 300. <br>You calculate: 300×6=1800.<br> What’s the next step?",
+    "options": ["Add 6 × 3", "Subtract 6 × 3", "Divide 1800 by 6", "Multiply 297 by 3"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q5",
+    "question": "A student wants to solve 128×21 by writing:<br> 128 × 3 × 7.<br> What should be the next step?",
+    "options": ["Multiply 128 × 3", "Multiply 3 × 7", "Multiply 7 + 3", "Multiply 128 × 12 directly"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q6",
+    "question": "A student is solving: 235 ÷ 5. He writes:<br> 235 × 2 = 470.<br> What should be the next step?",
+    "options": ["Multiply 5 × 5", "Divide 470 by 2", "Divide 470 by 5", "Divide 470 by 10"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q7",
+    "question": "A student is solving: 180 ÷ 15, and writes:<br> 180 ÷ 3 = 60.<br> What should they do next?",
+    "options": ["Multiply 60 × 5", "Divide 60 by 3", "Subtract 3 from 180", "Divide 60 by 5"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q8",
+    "question": "Which of the following best decomposes the dividend in 240 ÷ 6?",
+    "options": ["(80×3)÷6", "(40×6)÷6", "(120×2)÷6", "240÷2÷3"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q9",
+    "question": "Which method correctly simplifies 18000 ÷ 3000?",
+    "options": ["Divide both by 1000", "Multiply both by 1000", "Divide only the divisor by 3", "Multiply 1800 by 3"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q10",
+    "question": "A student solves 144 like this:<br> 80 ÷ 8 = 10, 60 ÷ 8 = 8, 144 ÷ 8 = 18.<br> What’s the mistake?",
+    "options": ["Added the parts incorrectly", "Used the wrong method", "Used 60 instead of 64", "Everything is correct"],
+    "correct": 2
+  }
+]
